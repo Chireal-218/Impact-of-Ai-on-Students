@@ -1,0 +1,7 @@
+# Keep locally, exclude from GitHub
+AI_Student_Impact_Analysis_Report.md
+AI_Student_Impact_Analysis_Report.pdf
+ai_student_impact_dataset (1).csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
